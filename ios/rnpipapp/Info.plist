@@ -56,5 +56,10 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<false/>
+<key>UIBackgroundModes</key>   <!-- ← added -->
+<array>
+  <string>audio</string>
+</array>
+
 </dict>
 </plist>
